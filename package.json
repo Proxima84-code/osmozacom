@@ -25,6 +25,7 @@
     "start": "node dist/server.mjs"
   },
   "dependencies": {
+    "@growthbook/growthbook": "^2.2.0",
     "@prisma/adapter-pg": "^7.10.1",
     "@prisma/client": "^7.10.1",
     "@prisma/composer": "0.24.0",
